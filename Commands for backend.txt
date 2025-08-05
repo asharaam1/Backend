@@ -1,0 +1,27 @@
+npm init -y
+npm install express
+
+ server.js 
+const express = require('express');
+const app = express();
+
+// Define a route
+app.get('/', (req, res) => {
+    res.send('Hello, Express!');
+});
+
+// Start the server
+const PORT = 3000;
+app.listen(PORT, () => {
+    console.log(Server running on http://localhost:${PORT});
+});
+
+
+node server.js
+npm install --save-dev nodemon
+npx nodemon index.js
+
+
+npm install cors
+//const cors = require('cors');
+app.use(cors());
